@@ -331,7 +331,7 @@ The six figures are the same six as in version 2, each exported as a 2400 x 1500
 
 The six PDFs were first checked without rendering, because the machine used here has no command-line PDF renderer. Each was checked to be a single page of 864 x 540 points, which is 12 x 7.5 inches, and its extracted text was compared with the matching PNG: titles, subtitles, panel and axis labels, printed values, subgroup denominators, legend entries, and captions are all present. Apart from their embedded dates, the six PDFs are byte-identical to those of the second run.
 
-On November 15, 2026, all six PDFs were rendered in the PDF viewer of the Claude desktop app's built-in browser and inspected as whole pages, at about 500 pixels across the page. Each is a complete page: every panel, curve, marker, interval, legend, and caption is drawn, nothing is clipped at the page edges, and no text overlaps. The confusion-matrix counts match `metrics.csv`. At that resolution the small text is legible, but it was not checked glyph by glyph.
+On November 15, 2026, all six PDFs were rendered in a browser-based PDF viewer and inspected as whole pages, at about 500 pixels across the page. Each is a complete page: every panel, curve, marker, interval, legend, and caption is drawn, nothing is clipped at the page edges, and no text overlaps. The confusion-matrix counts match `metrics.csv`. At that resolution the small text is legible, but it was not checked glyph by glyph.
 
 ### Artifact and publication boundaries
 
