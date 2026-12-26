@@ -1,4 +1,5 @@
 #!/usr/bin/env Rscript
+# Copyright 2026 Esad Kopru, https://github.com/efkopru/income-level-prediction. Reuse only with credit: see LICENSE.md.
 # Additional ggplot2 views and derived statistics from verified public aggregates.
 check_summary_destination <- function(root, source, destination) {
   path_key <- function(x) if (.Platform$OS.type == "windows") tolower(x) else x
@@ -85,9 +86,9 @@ create_results_summary <- function(source, destination, root = getwd()) {
   on.exit(if (pdf_open) grDevices::dev.off(), add = TRUE)
   grDevices::pdf(file.path(destination, "results_summary.pdf"), width = 12, height = 7.5,
     onefile = TRUE, useDingbats = FALSE, title = "Income prediction: additional results summary",
-    author = "", bg = "#FAFBFD")
+    author = module$income_author, bg = "#FAFBFD")
   pdf_open <- TRUE
-  for (plot in plots) print(plot)
+  for (plot in plots) print(module$with_income_credit(plot))
   grDevices::dev.off(); pdf_open <- FALSE
   module$write_results_summary_report(tables, summaries, catalog, destination)
   write_csv(catalog, "figure_catalog.csv")

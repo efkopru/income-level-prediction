@@ -1,3 +1,4 @@
+# Copyright 2026 Esad Kopru, https://github.com/efkopru/income-level-prediction. Reuse only with credit: see LICENSE.md.
 # Additional, aggregate-only views of the saved historical benchmark.
 # This module never fits models or writes artifacts. R/plots.R supplies its
 # established model labels, colors, and theme; summary_statistics.R supplies

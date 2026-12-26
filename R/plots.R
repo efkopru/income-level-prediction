@@ -1,3 +1,4 @@
+# Copyright 2026 Esad Kopru, https://github.com/efkopru/income-level-prediction. Reuse only with credit: see LICENSE.md.
 # Publication graphics for the revised R analysis. Every figure is derived from
 # the saved evaluation tables; no results, rankings, or intervals are hard-coded.
 
@@ -5,6 +6,15 @@ income_plot_labels <- c(majority = "Majority baseline", logistic = "Ridge logist
   tree = "Decision tree", forest = "Random forest", svm = "Linear SVM")
 income_plot_colors <- c(majority = "#697586", logistic = "#0072B2",
   tree = "#D55E00", forest = "#009E73", svm = "#7250A2")
+
+# A figure is often copied without its report, so the last line of every caption
+# says whose work it is. Plain ASCII, because figures are drawn in the C locale.
+income_author <- "Esad Kopru"
+income_credit <- "(c) 2026 Esad Kopru. Reuse only with credit. github.com/efkopru/income-level-prediction"
+
+with_income_credit <- function(plot) {
+  plot + ggplot2::labs(caption = paste(c(plot$labels$caption, income_credit), collapse = "\n"))
+}
 
 chart_subtitle <- function(n, smoke, official = TRUE) {
   provenance <- if (official) "UCI Adult" else "CUSTOM INPUTS: unverified source"
@@ -55,7 +65,7 @@ income_model_factor <- function(model, reverse = FALSE) {
 # library. Text metrics and every output byte then depend on an unrecorded
 # package. Naming the base device ties rendering to the recorded R version.
 save_income_png <- function(plot, path) {
-  ggplot2::ggsave(path, plot = plot, device = grDevices::png, width = 12, height = 7.5,
+  ggplot2::ggsave(path, plot = with_income_credit(plot), device = grDevices::png, width = 12, height = 7.5,
     units = "in", dpi = 200, bg = "#FAFBFD", limitsize = TRUE)
   invisible(path)
 }
@@ -71,8 +81,8 @@ save_income_figure <- function(plot, directory, name) {
   paths <- c(png = file.path(directory, paste0(name, ".png")),
     pdf = file.path(directory, paste0(name, ".pdf")))
   save_income_png(plot, paths[["png"]])
-  ggplot2::ggsave(paths[["pdf"]], plot = plot, width = 12, height = 7.5,
-    units = "in", device = grDevices::pdf, useDingbats = FALSE, bg = "#FAFBFD")
+  ggplot2::ggsave(paths[["pdf"]], plot = with_income_credit(plot), width = 12, height = 7.5,
+    units = "in", device = grDevices::pdf, useDingbats = FALSE, bg = "#FAFBFD", author = income_author)
   paths
 }
 

@@ -1,4 +1,5 @@
 #!/usr/bin/env Rscript
+# Copyright 2026 Esad Kopru, https://github.com/efkopru/income-level-prediction. Reuse only with credit: see LICENSE.md.
 # Read-only, offline verification of the additional version 2 results summary.
 verify_results_summary <- function(root = getwd(), quiet = FALSE) {
   root <- normalizePath(root, winslash = "/", mustWork = TRUE)

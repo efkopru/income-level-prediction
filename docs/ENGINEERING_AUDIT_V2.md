@@ -1,5 +1,7 @@
 # Engineering audit for methodology version 2
 
+By [Esad Kopru](https://www.ekopru.com/), 2026. Reuse only with credit: see [LICENSE.md](../LICENSE.md).
+
 Audit date: October 8, 2026. This audit examined the local R source, command-line entry point, dependency installer, tests, workflow, evidence exporter, documentation, and saved version 1 artifacts. It did not publish a repository or change the live portfolio.
 
 ## Baseline independently checked

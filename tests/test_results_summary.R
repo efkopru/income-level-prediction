@@ -1,3 +1,4 @@
+# Copyright 2026 Esad Kopru, https://github.com/efkopru/income-level-prediction. Reuse only with credit: see LICENSE.md.
 # Offline aggregate arithmetic and corruption checks. No fitting or figure rendering.
 run_results_summary_tests <- function(root) {
   source(file.path(root, "R", "summary_statistics.R"), local = TRUE)

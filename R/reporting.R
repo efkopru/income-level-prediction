@@ -1,3 +1,4 @@
+# Copyright 2026 Esad Kopru, https://github.com/efkopru/income-level-prediction. Reuse only with credit: see LICENSE.md.
 # Narrative is generated from the current run, never copied from older scores.
 write_run_methodology <- function(options, official, n_training, n_test) {
   settings <- income_run_settings(options)

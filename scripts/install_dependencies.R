@@ -1,4 +1,5 @@
 #!/usr/bin/env Rscript
+# Copyright 2026 Esad Kopru, https://github.com/efkopru/income-level-prediction. Reuse only with credit: see LICENSE.md.
 # Restore recorded package versions without activating an automatic .Rprofile.
 # R's Unix front end passes each space in the script path as "~+~".
 invocation <- gsub("~+~", " ", grep("^--file=", commandArgs(FALSE), value = TRUE), fixed = TRUE)

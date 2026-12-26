@@ -1,4 +1,5 @@
 #!/usr/bin/env Rscript
+# Copyright 2026 Esad Kopru, https://github.com/efkopru/income-level-prediction. Reuse only with credit: see LICENSE.md.
 # Export only aggregate artifacts from a completed methodology-v3 reference run.
 # Earlier versions are published under docs/evidence and are not re-exported.
 export_evidence <- function(source, destination) {

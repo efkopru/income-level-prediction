@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Reuse only with credit. If you use any part of this work, give the reference below. LICENSE.md has the rules."
+title: "Income Level Prediction Using R"
+type: software
+abstract: >-
+  A reproducible R comparison of a majority baseline, ridge logistic regression, a decision tree, a
+  random forest and a linear SVM on the UCI Adult dataset, with grouped cross-validation, uncertainty
+  estimates and traceable outputs.
+authors:
+  - family-names: "Kopru"
+    given-names: "Esad"
+    website: "https://www.ekopru.com/"
+version: "3"
+date-released: 2026-11-14
+url: "https://github.com/efkopru/income-level-prediction"
+repository-code: "https://github.com/efkopru/income-level-prediction"
+license-url: "https://github.com/efkopru/income-level-prediction/blob/main/LICENSE.md"

@@ -1,5 +1,7 @@
 # Validation record: versions 2 and 3
 
+By [Esad Kopru](https://www.ekopru.com/), 2026. Reuse only with credit: see [LICENSE.md](../LICENSE.md).
+
 Version 3, a separate experiment with wider tuning grids, is recorded in [its own section](#version-3-experiment-november-14-2026) at the end of this record. The version 2 record below is unchanged by it.
 
 The version 2 full run completed on October 8, 2026 and is preserved in `results/v2-full-2026-10-08`. Its reviewed aggregate export is [`evidence/v2-full-2026-10-08`](evidence/v2-full-2026-10-08/). The [results and conclusion](evidence/v2-full-2026-10-08/report.md), [declared protocol](METHODOLOGY_V2.md), and audit records document the published experiment. Its nine source files are preserved in the [version 2 source snapshot](../archive/v2-2026-10-08/README.md); current maintenance code has separate hashes. The complete [version 1 validation record](../archive/v1-2026-10-08/docs/VALIDATION.md) remains unchanged.
@@ -365,3 +367,9 @@ Hosted checks for commit `ca08698` then passed in all four Windows and Linux job
 Two sections above, written on October 8, 2026, say that the live portfolio remains unchanged. That no longer holds. A check of the [portfolio page](https://www.ekopru.com/income-level-prediction-using-r/index.html) on November 15, 2026 found the version 2 update live. The page links to this repository instead of [efkopru/ILPrediction](https://github.com/efkopru/ILPrediction) and shows the version 2 results and the ten results-summary charts. It keeps the 26 original slides in a separate historical gallery and links the technical report, presentation, chart book, and eleven summary CSV files. The server reports the page as last modified on November 13, 2026, so this version was live by then at the latest.
 
 The page does not yet show version 3. The site tags each linked file with the first 12 characters of its SHA-256 hash. Comparing those tags with the repository found two outdated files: the scorecard chart and the chart book, which predate the scorecard legend fix. The other nine charts and all eleven CSV files match the repository.
+
+## Author credit, December 26, 2026
+
+Both supplements in `docs/figures/` were regenerated from the same published version 2 aggregates so that every figure, report page and PDF names Esad Kopru. The 13 CSV tables other than the two manifests are byte-identical to the earlier ones; only the credit line in each caption, the byline, the footer and the file fields are new. The 26 historical slides gained one line in their empty footer band, added as an update after the original file, whose bytes are unchanged. `docs/evidence/`, `archive/` and both protocols were not touched.
+
+Checked locally on Windows with R 4.6.1: the evidence verifier, 49 evidence-verifier cases, 27 offline checks, 9 supplemental-plot checks, 24 results-summary checks, 9 summary-verifier cases, the summary verifier, the new author check (`tests/test_credits.R`) and the smoke run all passed.

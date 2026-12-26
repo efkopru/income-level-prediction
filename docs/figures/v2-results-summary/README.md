@@ -1,5 +1,7 @@
 # Additional results summary
 
+By [Esad Kopru](https://www.ekopru.com/), 2026. Reuse only with credit: see [LICENSE.md](../../../LICENSE.md).
+
 Open `index.html` for the responsive gallery and statistics, or `results_summary.pdf` for the ten-page chart book.
 All ten PNGs are 2400 x 1500 pixels; the PDF pages are 12 x 7.5 inches. These additional views use verified published aggregates without changing the original evidence.
 

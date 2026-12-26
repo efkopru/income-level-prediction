@@ -4,5 +4,5 @@
 "published_aggregate","docs/evidence/v2-full-2026-10-08/paired_differences.csv",3309,"679a4941a561df3b883e975cef757fce"
 "published_aggregate","docs/evidence/v2-full-2026-10-08/bootstrap_design.csv",189,"174a65cee06d6ed5e40a3b0a7c6c0540"
 "published_manifest","docs/evidence/v2-full-2026-10-08/public_artifact_manifest.csv",2105,"ead576069887a5eda6f6e749473a8753"
-"render_source","scripts/render_evidence_figures.R",15276,"056d82489e9c1ac4890193041a0fd9d3"
-"render_source","R/plots.R",24952,"70f8173a3f618024e787cf3960f545fd"
+"render_source","scripts/render_evidence_figures.R",15519,"61208b942a692593a6d76daf60c9073a"
+"render_source","R/plots.R",25575,"fdbf8f5b56b2e969fed0d37219b3a40c"
