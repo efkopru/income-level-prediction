@@ -1,4 +1,5 @@
 #!/usr/bin/env Rscript
+# Copyright 2026 Esad Kopru, https://github.com/efkopru/income-level-prediction. Reuse only with credit: see LICENSE.md.
 # Re-render aggregate evidence only. This script never fits models or resamples data.
 resolve_figure_destination <- function(path) {
   if (length(path) != 1L || is.na(path) || !nzchar(path)) stop("Destination must be one nonempty path.")
@@ -171,6 +172,7 @@ render_evidence_figures <- function(source, destination, root) {
     "source_validation: all four aggregate CSV hashes and sizes checked against public_artifact_manifest.csv before CSV parsing"),
     file.path(destination, "render_context.txt"))
   writeLines(c("# Supplemental v2 uncertainty figures", "",
+    "By [Esad Kopru](https://www.ekopru.com/), 2026. Reuse only with credit: see [LICENSE.md](../../../LICENSE.md).", "",
     "These figures re-render already published aggregate evidence. No models were refitted, no bootstrap draws were made, and no intervals were recomputed.",
     "The original v2 full-run evidence, plots, reports, and manifests remain unchanged.", "",
     "- `model_comparison.png` and `.pdf`: all five models across the original four comparison metrics, with small hollow markers and foreground interval bars on a common 0-1 metric scale.",

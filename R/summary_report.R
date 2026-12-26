@@ -1,3 +1,4 @@
+# Copyright 2026 Esad Kopru, https://github.com/efkopru/income-level-prediction. Reuse only with credit: see LICENSE.md.
 # Portable HTML and Markdown companions for aggregate-only result summaries.
 summary_html_escape <- function(x) {
   x <- as.character(x)
@@ -97,8 +98,10 @@ write_results_summary_report <- function(raw, derived, catalog, destination) {
   nav <- paste0("<li><a href='#", catalog$file, "'>", summary_html_escape(catalog$title), "</a></li>", collapse = "")
   html <- c("<!doctype html><html lang='en'><head><meta charset='utf-8'>",
     "<meta name='viewport' content='width=device-width, initial-scale=1'><title>Income prediction: results summary</title>",
+    "<meta name='author' content='Esad Kopru'><meta name='copyright' content='&copy; 2026 Esad Kopru'><link rel='author' href='https://www.ekopru.com/'>",
     "<style>:root{color-scheme:light}*{box-sizing:border-box}body{margin:0;background:#f5f7fa;color:#182b3a;font:17px/1.6 system-ui,sans-serif}main{max-width:1240px;margin:auto;padding:32px 24px 70px}h1{font-size:clamp(2rem,5vw,3.25rem);line-height:1.12;margin:16px 0}h2{font-size:1.6rem;line-height:1.25}a{color:#005b8a;text-underline-offset:3px}a:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #b96500;outline-offset:4px}.eyebrow{font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;color:#445468}.intro{max-width:900px}.notice{border-left:4px solid #697586;background:#fff;padding:16px 20px}.findings{padding-left:24px}.findings li{margin:12px 0}.table-scroll{max-width:100%;overflow-x:auto;background:#fff;margin:24px 0}table{border-collapse:collapse;width:100%;font-size:.9rem;white-space:nowrap}caption{text-align:left;padding:14px;font-weight:700}th,td{padding:10px 14px;text-align:right;border-bottom:1px solid #dce3ea}th:first-child,td:first-child{text-align:left}th{background:#eaf0f5}figure{margin:20px 0}img{display:block;width:100%;height:auto;aspect-ratio:8/5;object-fit:contain;background:#fafbfd}figcaption,.meta{font-size:.85rem;color:#445468}.figure-section{margin:52px 0;scroll-margin-top:18px;border-top:1px solid #cbd5df;padding-top:24px}.downloads,.chart-nav{columns:2;column-gap:32px}li{break-inside:avoid}details{margin:24px 0}summary{cursor:pointer;font-weight:700}.footer{margin-top:48px;font-size:.9rem}code{font-size:.85em;overflow-wrap:anywhere}@media(max-width:650px){main{padding:22px 14px 50px}body{font-size:16px}.downloads,.chart-nav{columns:1}.notice{padding:12px}.figure-section{margin:34px 0}h2{font-size:1.35rem}}@media print{main{max-width:none;padding:0}.figure-section{break-inside:avoid}.chart-nav,details{display:none}a{color:inherit}}</style></head><body><main>",
     "<header><p class='eyebrow'>R / ggplot2 / historical Adult benchmark</p><h1>What the income classifiers get right and miss</h1>",
+    "<p>By <a rel='author' href='https://www.ekopru.com/'>Esad Kopru</a></p>",
     sprintf("<p class='intro'>Ten additional views of the recorded version 2 results: %s test records, %.2f%% in the &gt;50K class, five model families, and fixed classification thresholds.</p>",
       format(m$n[1], big.mark = ","), 100 * m$positive_rate[1]),
     "<p><a href='results_summary.pdf'>Download the ten-page chart book (PDF)</a> | <a href='#statistics'>Summary statistics</a> | <a href='#downloads'>CSV downloads</a></p></header>",
@@ -116,9 +119,11 @@ write_results_summary_report <- function(raw, derived, catalog, destination) {
     paste0("<section id='downloads'><h2>Download the statistics</h2><ul class='downloads'>", csv_links, "</ul></section>"),
     "<details><summary>Definitions and interpretation limits</summary><ul>",
     paste0("<li>", summary_html_escape(definitions), "</li>", collapse = ""), "</ul></details>",
-    "<footer class='footer'><p>Data source: <a href='https://archive.ics.uci.edu/dataset/2/adult'>UCI Adult</a>, Becker and Kohavi (1996), DOI 10.24432/C5XW20, CC BY 4.0. The dataset describes historical census-derived records.</p><p><a href='provenance.csv'>Input and source hashes</a> | <a href='artifact_manifest.csv'>Output manifest</a> | <a href='README.md'>Reproduction and file guide</a></p></footer></main></body></html>")
+    "<footer class='footer'><p>Data source: <a href='https://archive.ics.uci.edu/dataset/2/adult'>UCI Adult</a>, Becker and Kohavi (1996), DOI 10.24432/C5XW20, CC BY 4.0. The dataset describes historical census-derived records.</p><p><a href='provenance.csv'>Input and source hashes</a> | <a href='artifact_manifest.csv'>Output manifest</a> | <a href='README.md'>Reproduction and file guide</a></p>",
+    "<p><strong>&copy; 2026 Esad Kopru.</strong> Reuse only with credit. You may quote, copy, share or adapt the text, figures and tables of this page only with this reference: Esad Kopru, <cite>Income Level Prediction Using R</cite>, 2026, https://github.com/efkopru/income-level-prediction</p></footer></main></body></html>")
   writeLines(html, file.path(destination, "index.html"), useBytes = TRUE)
   md <- c("# Additional results summary", "",
+    "By [Esad Kopru](https://www.ekopru.com/), 2026. Reuse only with credit: see [LICENSE.md](../../../LICENSE.md).", "",
     "Open `index.html` for the responsive gallery and statistics, or `results_summary.pdf` for the ten-page chart book.",
     "All ten PNGs are 2400 x 1500 pixels; the PDF pages are 12 x 7.5 inches. These additional views use verified published aggregates without changing the original evidence.", "",
     "## Results", "", paste0("- ", findings), "", "## Figures", "",

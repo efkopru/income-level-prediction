@@ -1,3 +1,4 @@
+# Copyright 2026 Esad Kopru, https://github.com/efkopru/income-level-prediction. Reuse only with credit: see LICENSE.md.
 # Version 3: version 2's grouped cross-validation, fixed thresholds, and
 # reused-test evaluation, with tuning grids widened past every version 2 edge.
 income_methodology_version <- function() 3L

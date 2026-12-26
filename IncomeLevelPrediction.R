@@ -1,4 +1,5 @@
 #!/usr/bin/env Rscript
+# Copyright 2026 Esad Kopru, https://github.com/efkopru/income-level-prediction. Reuse only with credit: see LICENSE.md.
 # Author: Esad Kopru
 # Version 3. The original script and the published-run source snapshots remain under archive/.
 main <- function(args = commandArgs(trailingOnly = TRUE)) {

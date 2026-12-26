@@ -1,5 +1,7 @@
 # Data source and handling
 
+By [Esad Kopru](https://www.ekopru.com/), 2026. Reuse only with credit: see [LICENSE.md](../LICENSE.md).
+
 This project uses the official training and test files from the [UCI Adult dataset](https://archive.ics.uci.edu/dataset/2/adult).
 
 | Input | Official URL | Original record count |

@@ -1,3 +1,4 @@
+# Copyright 2026 Esad Kopru, https://github.com/efkopru/income-level-prediction. Reuse only with credit: see LICENSE.md.
 # Model fitting and evaluation. Preprocessing must be fitted on training data
 # before calling these functions. Higher scores always mean evidence for >50K.
 

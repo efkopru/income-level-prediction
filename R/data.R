@@ -1,3 +1,4 @@
+# Copyright 2026 Esad Kopru, https://github.com/efkopru/income-level-prediction. Reuse only with credit: see LICENSE.md.
 # Data acquisition and training-only preprocessing.
 adult_columns <- c("age", "workclass", "fnlwgt", "education", "educationnum",
   "maritalstatus", "occupation", "relationship", "race", "sex", "capitalgain",

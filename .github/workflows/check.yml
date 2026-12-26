@@ -1,3 +1,4 @@
+# Copyright 2026 Esad Kopru, https://github.com/efkopru/income-level-prediction. Reuse only with credit: see LICENSE.md.
 name: R checks
 
 env:
@@ -36,6 +37,8 @@ jobs:
         run: Rscript --vanilla tests/test_evidence_verifier.R
       - name: Run offline checks
         run: Rscript --vanilla tests/run_tests.R
+      - name: Check that everything names its author
+        run: Rscript --vanilla tests/test_credits.R
       - name: Test supplemental uncertainty plots
         run: Rscript --vanilla tests/test_review_plots.R
       - name: Test additional results statistics

@@ -1,5 +1,7 @@
 # Supplemental v2 uncertainty figures
 
+By [Esad Kopru](https://www.ekopru.com/), 2026. Reuse only with credit: see [LICENSE.md](../../../LICENSE.md).
+
 These figures re-render already published aggregate evidence. No models were refitted, no bootstrap draws were made, and no intervals were recomputed.
 The original v2 full-run evidence, plots, reports, and manifests remain unchanged.
 

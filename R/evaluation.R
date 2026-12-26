@@ -1,3 +1,4 @@
+# Copyright 2026 Esad Kopru, https://github.com/efkopru/income-level-prediction. Reuse only with credit: see LICENSE.md.
 # Aggregate evaluation. Test outcomes are used here only after fitting is complete.
 
 probability_metrics <- function(truth, score) {

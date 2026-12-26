@@ -1,5 +1,7 @@
 # Portfolio handoff: versions 2 and 3
 
+By [Esad Kopru](https://www.ekopru.com/), 2026. Reuse only with credit: see [LICENSE.md](../LICENSE.md).
+
 The [portfolio page](https://www.ekopru.com/income-level-prediction-using-r/index.html) describes Esad Kopru's independent R learning project. It originally linked to [efkopru/ILPrediction](https://github.com/efkopru/ILPrediction) and showed 26 historical presentation images; the version 2 update now links to this repository and keeps those slides in a separate historical gallery. Preserve that ownership and history. The original script and complete version 1 source/evidence snapshot remain under `archive/`.
 
 The revised project's public repository is [efkopru/income-level-prediction](https://github.com/efkopru/income-level-prediction). This document supplies the portfolio update copy and assets from the completed version 2 run and, beside it, from the version 3 run, which repeated version 2 with wider tuning grids. For version 2, independent output auditing and visual inspection of all six PNG/PDF pairs are complete. For version 3, the output audit is complete, all six PNGs were inspected, and its six PDFs were rendered and inspected at reduced resolution. As of November 15, 2026, the live page carries the version 2 update but not version 3, and its scorecard chart and chart book predate the scorecard legend fix; every other chart and CSV file it links matches the repository.
@@ -163,6 +165,6 @@ Retain the 26 existing images in a separate **Original historical presentation**
 - Inspect all six PNGs and corresponding PDFs for missing labels, clipping, overlap, and readable chart text. The version 3 PDFs were inspected only at reduced resolution, so check their small text at full size.
 - Verify exported hashes and byte sizes, then inspect the publication tree for raw records, private paths, model files, secrets, and unsupported claims.
 - Keep the original script and version 1 snapshot unchanged. Do not infer a version 2 improvement caused by one modification when several parts of the experiment changed. Do not present version 3 as an improvement on version 2, or attribute a difference between them to one grid: four grids changed at once and the test file was reused.
-- Preserve UCI attribution. Select a code license explicitly if open-source reuse is intended.
+- Preserve UCI attribution. The code and the text may be reused only with credit to Esad Kopru: see [LICENSE.md](../LICENSE.md).
 - When publication is authorized, verify the remote target, visibility, final uploaded contents, live source link, and matching gallery assets. A local successful run or configured CI workflow does not establish a remote publication or CI pass.
 

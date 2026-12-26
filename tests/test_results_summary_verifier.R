@@ -1,4 +1,5 @@
 #!/usr/bin/env Rscript
+# Copyright 2026 Esad Kopru, https://github.com/efkopru/income-level-prediction. Reuse only with credit: see LICENSE.md.
 # Offline verifier rejection tests; all mutations stay in one temporary copy.
 run_results_summary_verifier_tests <- function(root) {
   root <- normalizePath(root, winslash = "/", mustWork = TRUE)

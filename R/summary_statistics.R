@@ -1,3 +1,4 @@
+# Copyright 2026 Esad Kopru, https://github.com/efkopru/income-level-prediction. Reuse only with credit: see LICENSE.md.
 # Descriptive arithmetic from preserved aggregate evidence only. No fitting,
 # record-level reconstruction, significance tests, or new uncertainty estimates.
 # Group and calibration interval endpoints are copied from published tables.

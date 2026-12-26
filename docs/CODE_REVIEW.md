@@ -1,5 +1,7 @@
 # Original code review
 
+By [Esad Kopru](https://www.ekopru.com/), 2026. Reuse only with credit: see [LICENSE.md](../LICENSE.md).
+
 The preserved source is [`archive/IncomeLevelPrediction_original.R`](../archive/IncomeLevelPrediction_original.R). The line numbers below refer to that archive, not the revised entry point. These findings concern implementation validity. The original presentation remains a historical artifact; its reported results must not be presented as results from the revised workflow.
 
 | Severity | Original lines | Finding | Current version 2 approach |

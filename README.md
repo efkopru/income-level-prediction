@@ -1,5 +1,7 @@
 # Income Level Prediction Using R
 
+By [Esad Kopru](https://www.ekopru.com/). Reuse only with credit: see [Credit and reuse](#credit-and-reuse).
+
 A reproducible R comparison of a majority baseline, ridge logistic regression, a decision tree, a probability random forest, and a linear SVM on the [UCI Adult dataset](https://archive.ics.uci.edu/dataset/2/adult). Esad Kopru built the original project as an independent learning exercise. Version 2 revised its evaluation and added grouped cross-validation, probability diagnostics, conditional uncertainty, and traceable outputs. Version 3 repeats the version 2 design with tuning grids widened past every setting version 2 selected. Both versions are reported.
 
 **Scope:** a historical, unweighted classification study. The official test file was already examined in versions 1 and 2, so version 3 evaluates a **reused benchmark test** for the third time, not a fresh independent confirmation. This is not a current-income estimator or deployed decision system.
@@ -50,8 +52,16 @@ The [original script](archive/IncomeLevelPrediction_original.R) mixed cleaned an
 
 [DETAILS.md](DETAILS.md) keeps the complete previous write-up and links the protocols, evidence, and [validation record](docs/VALIDATION.md).
 
-## Attribution and code rights
+## Credit and reuse
+
+© 2026 Esad Kopru. Reuse only with credit. You may quote, copy, share, or adapt any part of this work, including its code, text, figures, tables, reports, and the original presentation, only with this reference:
+
+> Esad Kopru, *Income Level Prediction Using R*, 2026, https://github.com/efkopru/income-level-prediction
+
+[LICENSE.md](LICENSE.md) has the full rules, and lists the material from others that needs its own credit.
+
+The data keep their own credit:
 
 Becker, B. and Kohavi, R. (1996). *Adult*. UCI Machine Learning Repository. [doi:10.24432/C5XW20](https://doi.org/10.24432/C5XW20). Data license: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-The historical labels, sampling, income threshold, and category definitions limit transfer to current populations. No code license has been selected; the data license does not license this project's code.
+The historical labels, sampling, income threshold, and category definitions limit transfer to current populations. The data license does not license this project's code.

@@ -1,3 +1,4 @@
+# Copyright 2026 Esad Kopru, https://github.com/efkopru/income-level-prediction. Reuse only with credit: see LICENSE.md.
 # Offline methodology-v3 regression checks. Run: Rscript --vanilla tests/run_tests.R
 invocation <- gsub("~+~", " ", grep("^--file=", commandArgs(FALSE), value = TRUE), fixed = TRUE)
 root <- if (length(invocation)) dirname(dirname(normalizePath(sub("^--file=", "", invocation[1L])))) else getwd()
@@ -551,7 +552,7 @@ run_income_tests <- function() {
     directory <- fixture_dir(); saved <- file.path(directory,"saved.png"); direct <- file.path(directory,"direct.png")
     save_income_png(plot,saved)
     grDevices::png(direct,width=12,height=7.5,units="in",res=200,bg="#FAFBFD")
-    tryCatch(print(plot),finally=grDevices::dev.off())
+    tryCatch(print(with_income_credit(plot)),finally=grDevices::dev.off())
     bytes <- function(path) readBin(path,"raw",n=file.info(path)$size)
     stopifnot(file.info(saved)$size>1000,identical(bytes(saved),bytes(direct)))
     header <- bytes(saved)[1:24]

@@ -1,5 +1,7 @@
 # Version 2 audit
 
+By [Esad Kopru](https://www.ekopru.com/), 2026. Reuse only with credit: see [LICENSE.md](../LICENSE.md).
+
 Audit date: October 8, 2026. Scope: original script, revised version 1 data handling, training, evaluation, saved evidence, interpretation, and the code changes required for version 2. The [version 1 snapshot](../archive/v1-2026-10-08/) preserves the prior implementation. The original implementation findings remain in [CODE_REVIEW.md](CODE_REVIEW.md).
 
 This document records issues and the chosen corrections. The completed run and validation record provide execution evidence; a planned correction is not itself evidence of a successful rerun.

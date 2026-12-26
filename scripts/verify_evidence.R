@@ -1,4 +1,5 @@
 #!/usr/bin/env Rscript
+# Copyright 2026 Esad Kopru, https://github.com/efkopru/income-level-prediction. Reuse only with credit: see LICENSE.md.
 # Read-only integrity checks for published evidence and its preserved source.
 # Run from any directory: Rscript --vanilla scripts/verify_evidence.R
 

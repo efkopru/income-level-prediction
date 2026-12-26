@@ -1,5 +1,7 @@
 # Income Level Prediction Using R: full details
 
+By [Esad Kopru](https://www.ekopru.com/), 2026. Reuse only with credit: see [LICENSE.md](LICENSE.md).
+
 This file keeps the project's complete write-up; [README.md](README.md) has the short summary.
 
 
@@ -228,9 +230,17 @@ The revised project is maintained in the public repository [efkopru/income-level
 
 The [portfolio page](https://www.ekopru.com/income-level-prediction-using-r/index.html) carries the version 2 update: it links to this repository instead of the historical [efkopru/ILPrediction](https://github.com/efkopru/ILPrediction) and shows the version 2 results and charts. As of November 15, 2026 it does not yet show version 3, and its scorecard chart and chart book predate the scorecard legend fix. The [portfolio handoff](docs/PORTFOLIO_HANDOFF.md) contains the copy and assets for both versions.
 
-## Attribution and code rights
+## Credit and reuse
+
+© 2026 Esad Kopru. Reuse only with credit. You may quote, copy, share, or adapt any part of this work, including its code, text, figures, tables, reports, and the original presentation, only with this reference:
+
+> Esad Kopru, *Income Level Prediction Using R*, 2026, https://github.com/efkopru/income-level-prediction
+
+[LICENSE.md](LICENSE.md) has the full rules, and lists the material from others that needs its own credit.
+
+The data keep their own credit:
 
 Becker, B. and Kohavi, R. (1996). *Adult*. UCI Machine Learning Repository. [doi:10.24432/C5XW20](https://doi.org/10.24432/C5XW20). Data license: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-The historical labels, sampling, income threshold, and category definitions limit transfer to current populations. No code license has been selected; the data license does not license this project's code.
+The historical labels, sampling, income threshold, and category definitions limit transfer to current populations. The data license does not license this project's code.
 
