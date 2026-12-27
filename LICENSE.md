@@ -41,7 +41,7 @@ It covers only rights that Esad Kopru holds. Material from others keeps its owne
 | UCI Adult dataset | The data behind every version; `data/` says how to get it | Becker, B. and Kohavi, R. (1996). *Adult*. UCI Machine Learning Repository. https://doi.org/10.24432/C5XW20. CC BY 4.0 |
 | R and the packages in `renv.lock` | Installed separately | Their authors, under their own licenses |
 
-The published evidence in `docs/evidence/`, the snapshots in `archive/` and the two protocols, `docs/METHODOLOGY_V2.md` and `docs/METHODOLOGY_V3.md`, keep their exact bytes, because their checksums are part of the record. They carry no credit line of their own. This page gives it: every rule above covers them too.
+The published evidence in `docs/evidence/`, the snapshots in `archive/` and the two protocols, `docs/METHODOLOGY_V2.md` and `docs/METHODOLOGY_V3.md`, keep their exact bytes, because their checksums are part of the record. They carry no credit line of their own. This page gives it: every rule above covers them too. `docs/figures/labeled-evidence/` has the charts of all three versions with the author's name below each one; use those to show or copy a chart.
 
 The work comes as it is, without any warranty.
 

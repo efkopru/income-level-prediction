@@ -117,18 +117,18 @@ Run provenance covers the entry point, six R modules, protocol, and lockfile, pl
 
 ## Version 2 gallery assets
 
-The six figures were generated in R with `ggplot2` and exported with the completed run. Every PNG is 2400 x 1500 pixels, and each matching PDF is a 12 x 7.5 inch vector export. All PNGs and rendered PDFs passed visual inspection, with no missing content or clipping. The links below point to the verified version 2 evidence files.
+The six figures were generated in R with `ggplot2` and exported with the completed run. Every PNG is 2400 x 1500 pixels, and each matching PDF is a 12 x 7.5 inch vector export. All PNGs and rendered PDFs passed visual inspection, with no missing content or clipping. The links below point to [labeled copies](figures/labeled-evidence/README.md) that name the author in a line below each chart; the verified version 2 files, without that line, are in `docs/evidence/v2-full-2026-10-08/`.
 
 | Figure | PNG / PDF | Caption and alt text |
 | --- | --- | --- |
-| Model comparison | [PNG](evidence/v2-full-2026-10-08/model_comparison.png) / [PDF](evidence/v2-full-2026-10-08/model_comparison.pdf) | Accuracy, balanced accuracy, ROC AUC, and average precision for five classifiers on the reused Adult test sample, with conditional 95% cluster-bootstrap intervals. |
-| ROC and precision-recall curves | [PNG](evidence/v2-full-2026-10-08/roc_pr_curves.png) / [PDF](evidence/v2-full-2026-10-08/roc_pr_curves.pdf) | ROC and precision-recall curves for five classifiers; SVM ranking uses oriented margins, and the precision-recall reference line shows test positive prevalence. |
-| Confusion matrices | [PNG](evidence/v2-full-2026-10-08/confusion_matrices.png) / [PDF](evidence/v2-full-2026-10-08/confusion_matrices.pdf) | Confusion matrices showing class counts and within-class percentages for five classifiers at the fixed probability or margin thresholds. |
-| Probability calibration | [PNG](evidence/v2-full-2026-10-08/calibration.png) / [PDF](evidence/v2-full-2026-10-08/calibration.pdf) | Observed versus predicted positive rates in fixed probability bins, with bin sizes and descriptive Wilson intervals for probability-producing models; SVM margins are excluded. |
-| Grouped cross-validation | [PNG](evidence/v2-full-2026-10-08/cv_comparison.png) / [PDF](evidence/v2-full-2026-10-08/cv_comparison.pdf) | Balanced accuracy across the five grouped training validation folds for each model's selected settings, showing fold variability rather than independent confidence intervals. |
-| Subgroup recall | [PNG](evidence/v2-full-2026-10-08/subgroup_recall.png) / [PDF](evidence/v2-full-2026-10-08/subgroup_recall.pdf) | Recall for recorded sex and race groups, with positive-class denominators and descriptive 95% Wilson intervals; these comparisons do not certify fairness. |
+| Model comparison | [PNG](figures/labeled-evidence/v2/model_comparison.png) / [PDF](figures/labeled-evidence/v2/model_comparison.pdf) | Accuracy, balanced accuracy, ROC AUC, and average precision for five classifiers on the reused Adult test sample, with conditional 95% cluster-bootstrap intervals. |
+| ROC and precision-recall curves | [PNG](figures/labeled-evidence/v2/roc_pr_curves.png) / [PDF](figures/labeled-evidence/v2/roc_pr_curves.pdf) | ROC and precision-recall curves for five classifiers; SVM ranking uses oriented margins, and the precision-recall reference line shows test positive prevalence. |
+| Confusion matrices | [PNG](figures/labeled-evidence/v2/confusion_matrices.png) / [PDF](figures/labeled-evidence/v2/confusion_matrices.pdf) | Confusion matrices showing class counts and within-class percentages for five classifiers at the fixed probability or margin thresholds. |
+| Probability calibration | [PNG](figures/labeled-evidence/v2/calibration.png) / [PDF](figures/labeled-evidence/v2/calibration.pdf) | Observed versus predicted positive rates in fixed probability bins, with bin sizes and descriptive Wilson intervals for probability-producing models; SVM margins are excluded. |
+| Grouped cross-validation | [PNG](figures/labeled-evidence/v2/cv_comparison.png) / [PDF](figures/labeled-evidence/v2/cv_comparison.pdf) | Balanced accuracy across the five grouped training validation folds for each model's selected settings, showing fold variability rather than independent confidence intervals. |
+| Subgroup recall | [PNG](figures/labeled-evidence/v2/subgroup_recall.png) / [PDF](figures/labeled-evidence/v2/subgroup_recall.pdf) | Recall for recorded sex and race groups, with positive-class denominators and descriptive 95% Wilson intervals; these comparisons do not certify fairness. |
 
-Copy assets from `docs/evidence/v2-full-2026-10-08/` into the portfolio assets directory. Preserve the PNG originals and offer the matching PDFs as accessible download links. Keep dataset attribution in the technical details. These plots belong to the revised project and must not be labeled as original historical slides.
+Copy assets from `docs/figures/labeled-evidence/v2/` into the portfolio assets directory. Preserve the PNG files and offer the matching PDFs as accessible download links. Keep dataset attribution in the technical details. These plots belong to the revised project and must not be labeled as original historical slides.
 
 Two [supplemental uncertainty figures](figures/v2-uncertainty-review/README.md) redraw the original aggregate tables without changing estimates or intervals. The updated metric comparison exposes narrow intervals; the paired-difference figure shows all six trained-model pairs across five metrics, with zero as the reference. Positive values mean model A minus model B. Use these in an explicitly labeled supplement with the same 2400 x 1500 dimensions and gallery behavior below. Preserve the original six-figure evidence gallery and identify the supplement as a presentation update, not a new model run.
 
@@ -138,12 +138,12 @@ Version 3 exported the same six figures, with the same dimensions and captions, 
 
 | Figure | PNG / PDF |
 | --- | --- |
-| Model comparison | [PNG](evidence/v3-full-2026-11-14/model_comparison.png) / [PDF](evidence/v3-full-2026-11-14/model_comparison.pdf) |
-| ROC and precision-recall curves | [PNG](evidence/v3-full-2026-11-14/roc_pr_curves.png) / [PDF](evidence/v3-full-2026-11-14/roc_pr_curves.pdf) |
-| Confusion matrices | [PNG](evidence/v3-full-2026-11-14/confusion_matrices.png) / [PDF](evidence/v3-full-2026-11-14/confusion_matrices.pdf) |
-| Probability calibration | [PNG](evidence/v3-full-2026-11-14/calibration.png) / [PDF](evidence/v3-full-2026-11-14/calibration.pdf) |
-| Grouped cross-validation | [PNG](evidence/v3-full-2026-11-14/cv_comparison.png) / [PDF](evidence/v3-full-2026-11-14/cv_comparison.pdf) |
-| Subgroup recall | [PNG](evidence/v3-full-2026-11-14/subgroup_recall.png) / [PDF](evidence/v3-full-2026-11-14/subgroup_recall.pdf) |
+| Model comparison | [PNG](figures/labeled-evidence/v3/model_comparison.png) / [PDF](figures/labeled-evidence/v3/model_comparison.pdf) |
+| ROC and precision-recall curves | [PNG](figures/labeled-evidence/v3/roc_pr_curves.png) / [PDF](figures/labeled-evidence/v3/roc_pr_curves.pdf) |
+| Confusion matrices | [PNG](figures/labeled-evidence/v3/confusion_matrices.png) / [PDF](figures/labeled-evidence/v3/confusion_matrices.pdf) |
+| Probability calibration | [PNG](figures/labeled-evidence/v3/calibration.png) / [PDF](figures/labeled-evidence/v3/calibration.pdf) |
+| Grouped cross-validation | [PNG](figures/labeled-evidence/v3/cv_comparison.png) / [PDF](figures/labeled-evidence/v3/cv_comparison.pdf) |
+| Subgroup recall | [PNG](figures/labeled-evidence/v3/subgroup_recall.png) / [PDF](figures/labeled-evidence/v3/subgroup_recall.pdf) |
 
 The captions and alt text in the version 2 table apply to the matching version 3 figure. If the page shows version 3 figures, give them their own labeled gallery; never mix figures from the two runs in one gallery. The page can also keep the version 2 gallery alone and link to the version 3 figures. Choose by layout, not by which run has the better test scores. The version 3 PDFs were rendered and inspected as whole pages at reduced resolution; their small text was not checked glyph by glyph.
 

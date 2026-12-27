@@ -8,7 +8,7 @@ A reproducible R comparison of a majority baseline, ridge logistic regression, a
 
 ## Version 2 results
 
-The October 8, 2026 full run used 32,537 training and 16,255 reused-test records ([report](docs/evidence/v2-full-2026-10-08/report.md)).
+The October 8, 2026 full run used 32,537 training and 16,255 reused-test records ([report](docs/evidence/v2-full-2026-10-08/report.md), [charts](docs/figures/labeled-evidence/README.md#version-2-october-8-2026)).
 
 - On the reused test, the tree had the highest observed accuracy (86.42%) and balanced accuracy (77.92%); the forest, preferred by training cross-validation, had the highest ROC AUC (0.9090) and average precision (0.7933).
 - The tree-minus-forest balanced-accuracy difference was only 0.043 percentage points. Its conditional 95% paired interval, -0.523 to 0.626 points, includes zero; it does not establish a clear balanced-accuracy advantage.
@@ -18,7 +18,7 @@ The October 8, 2026 full run used 32,537 training and 16,255 reused-test records
 
 ## Version 3 results
 
-The November 14, 2026 full run used the same records, folds, and seed ([report](docs/evidence/v3-full-2026-11-14/report.md)). Recorded grid positions (plateau: a margin below 0.001 in mean fold balanced accuracy; labels are not significance tests):
+The November 14, 2026 full run used the same records, folds, and seed ([report](docs/evidence/v3-full-2026-11-14/report.md), [charts](docs/figures/labeled-evidence/README.md#version-3-november-14-2026)). Recorded grid positions (plateau: a margin below 0.001 in mean fold balanced accuracy; labels are not significance tests):
 
 - Ridge `lambda = 0.00001` (version 2: `0.0001`): interior, 5th of 6; plateau on both sides.
 - Tree `cp = 0.0005` (unchanged): interior, 4th of 9; separated on both sides.

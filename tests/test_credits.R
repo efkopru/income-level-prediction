@@ -20,6 +20,13 @@ for (name in files[grepl("^docs/figures/.*[.]pdf$", files)]) {
   bytes <- readBin(file.path(root, name), "raw", file.size(file.path(root, name)))
   if (!length(grepRaw("/Author (Esad Kopru)", bytes, fixed = TRUE))) stop(name, " does not name the author in its fields.")
 }
+# The charts of the frozen record keep their bytes; each has a copy with the author's name below it.
+charts <- list.files(file.path(root, "docs/evidence"), "[.]png$", recursive = TRUE)
+stopifnot(length(charts) >= 14L)
+for (name in charts) {
+  version <- if (startsWith(name, "full-")) "v1" else sub("-.*", "", name)
+  if (!file.exists(file.path(root, "docs/figures/labeled-evidence", version, basename(name)))) stop(name, " has no labeled copy.")
+}
 reference <- "Income Level Prediction Using R*, 2026, https://github.com/efkopru/income-level-prediction"
 for (name in c("LICENSE.md", "README.md", "DETAILS.md")) if (!has(name, reference)) stop(name, " lacks the reference.")
 if (!has("LICENSE.md", "docs/evidence/")) stop("LICENSE.md must name the credit of the frozen record.")
